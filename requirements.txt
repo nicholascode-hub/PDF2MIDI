@@ -1,0 +1,6 @@
+pymupdf>=1.23      # renderiza PDF -> imagem (sem precisar de poppler)
+# --- Motores OMR (instale pelo menos um; o Audiveris é externo, ver README) ---
+# homr             # OMR por deep learning (pip install homr)
+# oemer            # alternativa (pip install oemer)
+# --- Testes ---
+# mido
